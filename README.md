@@ -4,7 +4,7 @@ Este proyecto implementa un sistema inteligente de control y reorganización aut
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 1. [Descripción General](#descripción-general)
 2. [Arquitectura del Sistema](#arquitectura-del-sistema)
@@ -17,7 +17,7 @@ Este proyecto implementa un sistema inteligente de control y reorganización aut
 
 ---
 
-## ⚙️ Descripción General
+##  Descripción General
 
 El objetivo del sistema es reorganizar cuatro posiciones fijas (`P1`, `P2`, `P3`, `P4`) ocupadas por **tres peones (dos blancos y uno rojo)** y **un espacio VACÍO** que actúa como espacio auxiliar de maniobra.
 
@@ -29,7 +29,7 @@ El flujo continuo del sistema se compone de cuatro fases:
 
 ---
 
-## 🧠 Modelo de Aprendizaje por Refuerzo (Q-Learning)
+##  Modelo de Aprendizaje por Refuerzo (Q-Learning)
 
 ### Espacio de Estados (S)
 - **Configuración de posiciones**: `(P1, P2, P3, P4)`.
@@ -57,7 +57,7 @@ El flujo continuo del sistema se compone de cuatro fases:
 
 ---
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 Control_IA_Robot_Delta/
@@ -81,7 +81,7 @@ Control_IA_Robot_Delta/
 
 ---
 
-## 📦 Requisitos del Sistema e Instalación
+##  Requisitos del Sistema e Instalación
 
 ### Requisitos Hardware
 - Robot Delta impulsado por servomotores / motores paso a paso.
@@ -98,7 +98,7 @@ Control_IA_Robot_Delta/
 
 ---
 
-## 🚀 Guía de Uso y Ejecución
+##  Guía de Uso y Ejecución
 
 ### 1. Entrenar el Agente Q-Learning
 Genera la tabla de valores Q óptimos y guarda el archivo `resultados/q_table_delta.npz`:
@@ -138,7 +138,7 @@ python aprendizaje_refuerzo/ejecutar_qlearning_delta.py --ejecutar
 
 ---
 
-## 🔌 Protocolo de Comunicación Hardware (Arduino)
+## Protocolo de Comunicación Hardware (Arduino)
 
 - **Puerto Serie por Defecto**: `COM11`
 - **Velocidad**: `115200 Baudios`
@@ -151,7 +151,7 @@ python aprendizaje_refuerzo/ejecutar_qlearning_delta.py --ejecutar
 
 ---
 
-## 📊 Resultados de Desempeño
+## Resultados de Desempeño
 
 - **Tasa de Éxito**: **100%** en la resolución de las 12 configuraciones iniciales.
 - **Optimalidad**: **100%** de las rutas encontradas corresponden a la distancia mínima de movimientos calculada por Búsqueda en Anchura (BFS).
