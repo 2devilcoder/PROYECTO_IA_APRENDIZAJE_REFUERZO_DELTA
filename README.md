@@ -1,5 +1,7 @@
 # Control IA Robot Delta: Reorganización de Peones con Q-Learning y Visión por Computadora (CNN)
 
+Ronald Andrés Gutiérrez Navarro
+
 Este proyecto implementa un sistema inteligente de control y reorganización autónoma de piezas para un **Robot Delta mecatrónico**. Combina visión por computadora basada en Redes Neuronales Convolucionales (CNN), Aprendizaje por Refuerzo tabular (Q-Learning) y comunicación serial de bajo nivel con microcontroladores Arduino.
 
 ---
