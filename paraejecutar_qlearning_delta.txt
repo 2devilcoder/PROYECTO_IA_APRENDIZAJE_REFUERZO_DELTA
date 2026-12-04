@@ -1,0 +1,5 @@
+python -m py_compile aprendizaje_refuerzo\ejecutar_qlearning_delta.py
+
+python aprendizaje_refuerzo\ejecutar_qlearning_delta.py --verificar
+
+python aprendizaje_refuerzo\ejecutar_qlearning_delta.py --ejecutar
